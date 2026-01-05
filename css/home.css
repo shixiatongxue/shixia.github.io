@@ -1,0 +1,176 @@
+/*轮播图*/
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+
+.carousel-indicators {
+  margin-left: 0;
+}
+
+.carousel-inner {
+  display: flex;
+  transition: transform 1s ease-in-out;
+}
+
+.carousel-item {
+  min-width: 100%;
+  height: 100%;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /*让图片以最佳的视觉效果填满容器*/
+}
+
+/* 控制按钮样式 */
+.carousel-control-prev,
+.carousel-control-next {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  top: 50%;
+  transform: translateY(-50%);
+  /*元素沿着 Y 轴向上移动自身高度的 50%*/
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  padding: 0 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.carousel-control-prev {
+  left: 10px;
+}
+
+.carousel-control-next {
+  right: 10px;
+}
+
+/* 隐藏指示器 */
+.carousel-indicators {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  /*将元素沿着水平方向（X 轴）向左移动自身宽度的 50%*/
+  display: flex;
+  gap: 5px;
+  /*元素5px间隔*/
+}
+
+.carousel-indicators button {
+  width: 10px;
+  height: 10px;
+  background-color: white;
+  /*border-radius: 50%;*/
+  border: none;
+  cursor: pointer;
+}
+
+.carousel-indicators .active {
+  background-color: #007bff;
+}
+
+
+/*内容*/
+.mainBody {
+  display: flex;
+  justify-content: space-around;
+  /*元素在主轴方向上均匀分布，并且每个子元素的两侧都会有相等的空白间隔*/
+  margin: 40px auto;
+  width: 82%;
+  align-items: center;
+  /*水平方向对齐*/
+  /*margin-bottom: 40px;*/
+}
+
+
+
+.mainBody img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  /*圆角*/
+  /*margin-left: 300px;*/
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.icon {
+  width: 2em;
+  height: 2em;
+  vertical-align: -0.15em;
+  fill: currentColor;
+  overflow: hidden;
+  /*display: block;*/
+}
+
+.mainBody_middle {
+  width: 60%;
+  text-align: left;
+  margin-left: 50px;
+}
+
+
+.mainBody .mainBody_middle .main_middle_content {
+  display: flex;
+  height: 50px;
+}
+
+.mainBody .mainBody_middle .main_middle_content p {
+  margin-left: 10px;
+  margin-top: 5px;
+  /*line-height: 50px;*/
+}
+
+.introduction {
+  /*margin-left: 80px;*/
+  /* display: flex; */
+  justify-content: center;
+  /*水平居中*/
+  flex-wrap: wrap;
+}
+
+
+.introduction h2 {
+  text-align: center;
+
+  color: #ff6666;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.introduction div {
+  border: 5px solid pink;
+  width: 700px;
+  height: 300px;
+  background-color: #fff;
+}
+
+.introduction .words {
+  font-size: 20px;
+}
+
+
+.subBody {
+  /*background-image: url(../images/摄影3.jpg);*/
+  background-color: pink;
+  width: 80%;
+  /*height: 100%;*/
+  /*background-position: center center;*/
+  margin: 0 auto;
+}
+
+.subBody p {
+  font-size: 20px;
+  /*padding-left: 200px;*/
+  /* background-image: url(../images/摄影3.jpg); */
+}

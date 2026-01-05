@@ -1,0 +1,37 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "518148",
+      "name": "9 学校市区",
+      "font_class": "9xuexiaoshiqu",
+      "unicode": "e88d",
+      "unicode_decimal": 59533
+    },
+    {
+      "icon_id": "1643514",
+      "name": "个人信息_宝贝姓名",
+      "font_class": "gerenxinxi_baobeixingming",
+      "unicode": "e69b",
+      "unicode_decimal": 59035
+    },
+    {
+      "icon_id": "6691792",
+      "name": "没有设置家乡@2x",
+      "font_class": "meiyoushezhijiaxiangx",
+      "unicode": "e641",
+      "unicode_decimal": 58945
+    },
+    {
+      "icon_id": "21435775",
+      "name": "年龄",
+      "font_class": "nianling",
+      "unicode": "e618",
+      "unicode_decimal": 58904
+    }
+  ]
+}

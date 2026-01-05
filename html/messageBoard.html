@@ -1,0 +1,65 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>留言板</title>
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/messageBoard.css">
+</head>
+
+<body>
+  <!-- 快捷导航 -->
+  <div class="nav">
+    <div class="shortcut">
+      <div class="wrapper">
+        <ul>
+          <li><a href="./home.html" class="login">念安</a></li>
+          <li><a href="./photo.html">照片墙</a></li>
+          <li><a href="./messageBoard.html">留言板</a></li>
+          <li><a href="./colorful.html" class="last-top">colorful</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <!-- 留言板 -->
+  <div class="mainBody">
+    <h1>留言板</h1>
+    <form id="message">
+      <div class="container">
+        <label for="username">姓名:</label>
+        <input type="text" id="username" name="username">
+      </div>
+      <div class="container">
+        <label for="phone">手机号:</label>
+        <input type="text" id="phone" name="phone">
+      </div>
+      <div class="container">
+        <label for="content">留言:</label>
+        <textarea name="content" id="content"></textarea>
+      </div>
+      <button type="submit" class="submit-btn">提交</button>
+    </form>
+  </div>
+
+  <!--弹窗-->
+  <div id="success" class="hide"></div>
+  <!-- 元素初始状态下是隐藏的 -->
+
+  <!-- 版权-->
+  <div class="copyright">
+    <p>
+      <a href="#">well-being</a>|
+      <a href="#">happy</a>|
+      <a href="#">cool</a>|
+      <a href="#">念安</a>|
+      <a href="#">cool</a>|
+      <a href="#">happy</a>|
+      <a href="#">well-being</a>
+    </p>
+    <p>CopyRight &2024.念安的2024年度总结 happy~</p>
+  </div>
+  <script src="../js/messageBoard.js"></script>
+</body>
+
+</html>

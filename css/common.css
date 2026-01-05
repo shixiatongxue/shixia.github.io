@@ -1,0 +1,86 @@
+/* 去除常见标签默认的 margin 和 padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 设置网页统一的字体大小、行高、字体系列相关属性 */
+body {
+  font: 16px/1.5 "Microsoft Yahei",
+    "Hiragino Sans GB", "Heiti SC", "WenQuanYi Micro Hei", sans-serif;
+  color: #333;
+}
+
+/* 去除列表默认样式 */
+ul,
+ol {
+  list-style: none;
+}
+
+/* 去除a标签默认下划线，并设置默认文字颜色 */
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+/* 快捷导航 */
+.nav {
+  /*与bootstrap中重名，覆盖掉*/
+  display: block;
+}
+
+.shortcut {
+  height: 52px;
+  background-color: pink;
+}
+
+.shortcut .wrapper {
+  display: flex;
+  justify-content: flex-end;
+  height: 52px;
+  margin-right: 3%;
+}
+
+.shortcut ul {
+  display: flex;
+  /*使li等宽排布*/
+  line-height: 52px;
+}
+
+.shortcut li a {
+  padding: 0 15px;
+  border-right: 1px solid #f196cb;
+  /*分割线*/
+  font-size: 14px;
+  color: #fff;
+}
+
+.shortcut li .last-top {
+  border-right: none;
+  /*最后一个分割线去掉*/
+}
+
+/*版权*/
+.copyright {
+  text-align: center;
+  height: 100px;
+  background-color: pink;
+  margin-top: 5%;
+  display: flex;
+  flex-direction: column;
+  /*主轴：竖直方向*/
+  justify-content: space-evenly;
+  /*主轴方向上，子元素间距相等*/
+}
+
+.copyright p {
+  /*margin-bottom: 10px;*/
+  color: #fff;
+}
+
+.copyright p a {
+  margin: 0 10px;
+  /*上下0 左右10*/
+  color: #fff;
+}

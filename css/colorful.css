@@ -1,0 +1,65 @@
+img {
+  width: 100%;
+  height: 100%;
+  vertical-align: middle;
+}
+
+/*colorfu*/
+.content .colorful h2 {
+    font-size: 30px;
+    color: #ffcccc;
+}
+
+.content .hobbylist {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.content .hobbyitem {
+    width: 30%;
+    background-color: #ffcccc;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.content .hobbyitem img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    /*按比例缩放内容*/
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.content .hobbyitem h3 {
+    color: #ff6666;
+    font-size: 20px;
+    margin-bottom: 10px;
+
+}
+
+.content .hobbyitem p {
+    margin-bottom: 0;
+}
+
+.content .gallery {
+    display: grid;
+    /*网格相关属性*/
+    grid-template-columns: repeat(3, 1fr);
+    /*创建一个三列的表格*/
+    grid-gap: 20px;
+    /*行之间的间隙*/
+    margin-top: 40px;
+}
+
+content.gallery img {
+    width: 300px;
+    height: 245px;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
